@@ -1,0 +1,17 @@
+while True:
+    kasutajanimi = input("Sisesta kasutajanimi (4-12 tähemärki, ainult tähed ja numbrid, tühikuid ei tohi olla): ")
+
+    if len(kasutajanimi) < 4 or len(kasutajanimi) > 12:
+        print("Nimi peab olema 4 kuni 12 märki pikk.")
+        continue
+
+    if " " in kasutajanimi:
+        print("Nimi ei tohi sisaldada tühikuid.")
+        continue
+
+    if not kasutajanimi.isalnum():
+        print("Nimi tohib sisaldada ainult tähti ja numbreid.")
+        continue
+
+    print("Nimi sobib!")
+    break
